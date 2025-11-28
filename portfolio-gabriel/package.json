@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-gabriel",
+  "version": "1.0.0",
+  "description": "Portfólio de Gabriel Henrique - HTML/CSS/JS Puro",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  }
+}
